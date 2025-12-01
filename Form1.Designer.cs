@@ -1,4 +1,4 @@
-﻿namespace WinFormsApp29
+﻿namespace WinFormsApp31
 {
     partial class Form1
     {
@@ -30,92 +30,72 @@
         {
             button1 = new Button();
             textBox1 = new TextBox();
-            textBox2 = new TextBox();
-            textBox3 = new TextBox();
-            listBox1 = new ListBox();
             label1 = new Label();
+            listBox1 = new ListBox();
             label2 = new Label();
-            label3 = new Label();
+            textBox2 = new TextBox();
             SuspendLayout();
             // 
             // button1
             // 
-            button1.Location = new Point(224, 52);
+            button1.Location = new Point(140, 84);
             button1.Name = "button1";
-            button1.Size = new Size(63, 23);
+            button1.Size = new Size(170, 23);
             button1.TabIndex = 0;
-            button1.Text = ">>";
+            button1.Text = "3 e bolunen sayilar";
             button1.UseVisualStyleBackColor = true;
             button1.Click += button1_Click;
             // 
             // textBox1
             // 
-            textBox1.Location = new Point(118, 7);
+            textBox1.Location = new Point(140, 16);
             textBox1.Name = "textBox1";
             textBox1.Size = new Size(100, 23);
             textBox1.TabIndex = 1;
             // 
-            // textBox2
+            // label1
             // 
-            textBox2.Location = new Point(118, 48);
-            textBox2.Name = "textBox2";
-            textBox2.Size = new Size(100, 23);
-            textBox2.TabIndex = 2;
-            // 
-            // textBox3
-            // 
-            textBox3.Location = new Point(118, 93);
-            textBox3.Name = "textBox3";
-            textBox3.Size = new Size(100, 23);
-            textBox3.TabIndex = 3;
+            label1.AutoSize = true;
+            label1.Location = new Point(81, 19);
+            label1.Name = "label1";
+            label1.Size = new Size(57, 15);
+            label1.TabIndex = 2;
+            label1.Text = "başlangıç";
             // 
             // listBox1
             // 
             listBox1.FormattingEnabled = true;
             listBox1.ItemHeight = 15;
-            listBox1.Location = new Point(293, 22);
+            listBox1.Location = new Point(95, 131);
             listBox1.Name = "listBox1";
             listBox1.Size = new Size(120, 94);
-            listBox1.TabIndex = 4;
-            // 
-            // label1
-            // 
-            label1.AutoSize = true;
-            label1.Location = new Point(15, 10);
-            label1.Name = "label1";
-            label1.Size = new Size(97, 15);
-            label1.TabIndex = 5;
-            label1.Text = "başlangıç miktarı";
+            listBox1.TabIndex = 3;
             // 
             // label2
             // 
             label2.AutoSize = true;
-            label2.Location = new Point(43, 48);
+            label2.Location = new Point(81, 48);
             label2.Name = "label2";
-            label2.Size = new Size(69, 15);
-            label2.TabIndex = 6;
-            label2.Text = "bitiş miktarı";
+            label2.Size = new Size(29, 15);
+            label2.TabIndex = 5;
+            label2.Text = "bitiş";
             // 
-            // label3
+            // textBox2
             // 
-            label3.AutoSize = true;
-            label3.Location = new Point(43, 96);
-            label3.Name = "label3";
-            label3.Size = new Size(69, 15);
-            label3.TabIndex = 7;
-            label3.Text = "artış miktarı";
+            textBox2.Location = new Point(140, 45);
+            textBox2.Name = "textBox2";
+            textBox2.Size = new Size(100, 23);
+            textBox2.TabIndex = 4;
             // 
             // Form1
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            ClientSize = new Size(513, 184);
-            Controls.Add(label3);
+            ClientSize = new Size(800, 450);
             Controls.Add(label2);
-            Controls.Add(label1);
-            Controls.Add(listBox1);
-            Controls.Add(textBox3);
             Controls.Add(textBox2);
+            Controls.Add(listBox1);
+            Controls.Add(label1);
             Controls.Add(textBox1);
             Controls.Add(button1);
             Name = "Form1";
@@ -128,11 +108,9 @@
 
         private Button button1;
         private TextBox textBox1;
-        private TextBox textBox2;
-        private TextBox textBox3;
-        private ListBox listBox1;
         private Label label1;
+        private ListBox listBox1;
         private Label label2;
-        private Label label3;
+        private TextBox textBox2;
     }
 }
